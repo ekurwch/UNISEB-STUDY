@@ -1,0 +1,64 @@
+ <!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Сургуулийн Нэр | Oxford Style</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="top-bar">
+            <div class="container">
+                <p>Манай сургуульд тавтай морилно уу</p>
+            </div>
+        </div>
+        <nav class="container">
+            <div class="logo">
+                <h1>SCHOOL<span>NAME</span></h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#">Бидний тухай</a></li>
+                <li><a href="#">Элсэлт</a></li>
+                <li><a href="#">Судалгаа</a></li>
+                <li><a href="#">Мэдээ мэдээлэл</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h2>Мэдлэг бол хүч</h2>
+            <p>Дэлхийн түвшний боловсролыг Монголдоо эзэмшицгээе.</p>
+            <a href="#" class="btn">Дэлгэрэнгүй үзэх</a>
+        </div>
+    </section>
+
+    <section class="container news-section">
+        <h3>Сүүлийн үеийн мэдээлэл</h3>
+        <div class="news-grid">
+            <div class="news-card">
+                <div class="news-img"></div>
+                <h4>Эрдэм шинжилгээний хурал</h4>
+                <p>Оюутнуудын дунд жил бүр зохиогддог эрдэм шинжилгээний бага хурал эхэллээ.</p>
+            </div>
+            <div class="news-card">
+                <div class="news-img"></div>
+                <h4>Шинэ элсэлт 2026</h4>
+                <p>Ирэх хичээлийн жилийн элсэлтийн бүртгэл албан ёсоор нээгдлээ.</p>
+            </div>
+            <div class="news-card">
+                <div class="news-img"></div>
+                <h4>Гадаад харилцаа</h4>
+                <p>Олон улсын их сургуулиудтай хамтарсан солилцооны хөтөлбөр хэрэгжиж байна.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Сургуулийн нэр. Бүх эрх хуулиар хамгаалагдсан.</p>
+    </footer>
+
+</body>
+</html>
