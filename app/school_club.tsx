@@ -40,28 +40,35 @@ export default function Home() {
           
           {/* Мэдээ 1: Эрдэм шинжилгээний хурал */}
           <div className="news-card">
-            <div className="news-img" style={{
-              // Мэдээ 1-ийн зураг
-<div className="news-img" style={{
-    backgroundImage: 'url("/image_1.jpg")', /* .png байсныг .jpg болгож засав */
-    backgroundSize: 'cover',
-    backgroundPosition: 'center',
-    backgroundColor: 'transparent'
-  }}></div>
-  
-  // Мэдээ 2-ын зураг
-  <div className="news-img" style={{
-    backgroundImage: 'url("/image_2.jpg")', /* Энэ нь зөв байна */
-    backgroundSize: 'cover',
-    backgroundPosition: 'center',
-    backgroundColor: 'transparent'
-  }}></div>
-              backgroundSize: 'cover',
-              backgroundPosition: 'center',
-              backgroundColor: 'transparent'
-            }}></div>
+            <div 
+              className="news-img" 
+              style={{
+                backgroundImage: 'url("/image_1.jpg")',
+                backgroundSize: 'cover',
+                backgroundPosition: 'center',
+                backgroundColor: 'transparent',
+                height: '200px' // Өндрийг нь тохируулж өгөх шаардлагатай
+              }}
+            ></div>
             <h4>Бие даасан судалгаа</h4>
             <p>Оюутнуудын дунд бие даан судалгаа хийх идэвхийг нэмэгдүүлэх зорилготой шинэ хөтөлбөр хэрэгжиж байна.</p>
+            <Link href="/news" style={{color: '#c99700', fontWeight: 'bold'}}>Унших</Link>
+          </div>
+
+          {/* Мэдээ 2: Жишээ нэмэлт мэдээ (шаардлагатай бол) */}
+          <div className="news-card">
+            <div 
+              className="news-img" 
+              style={{
+                backgroundImage: 'url("/image_2.jpg")',
+                backgroundSize: 'cover',
+                backgroundPosition: 'center',
+                backgroundColor: 'transparent',
+                height: '200px'
+              }}
+            ></div>
+            <h4>Сургуулийн үйл ажиллагаа</h4>
+            <p>Шинэ хичээлийн жилийн нээлт болон бусад арга хэмжээний тов гарлаа.</p>
             <Link href="/news" style={{color: '#c99700', fontWeight: 'bold'}}>Унших</Link>
           </div>
 
